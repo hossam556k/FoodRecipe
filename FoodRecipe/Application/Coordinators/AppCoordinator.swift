@@ -15,7 +15,7 @@ final class AppCoordinator: Coordinator {
     // MARK: - Coordinator
 
     func start() {
-        let viewController = ViewController()
+        let viewController = HomeViewController()
 
         navigationController.setViewControllers(
             [viewController],
