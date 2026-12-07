@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		5245229230C3A26200CFFD42 /* FoodRecipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoodRecipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		52BC23DB30C6B7690003E156 /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +46,7 @@
 			children = (
 				5245229430C3A26200CFFD42 /* FoodRecipe */,
 				5245229330C3A26200CFFD42 /* Products */,
+				52BC23DB30C6B7690003E156 /* .swiftlint.yml */,
 			);
 			sourceTree = "<group>";
 		};
@@ -66,8 +68,12 @@
 				5245228E30C3A26200CFFD42 /* Sources */,
 				5245228F30C3A26200CFFD42 /* Frameworks */,
 				5245229030C3A26200CFFD42 /* Resources */,
+				5273B0A030C6C8DC002E3719 /* Swift Lint */,
 			);
 			buildRules = (
+			);
+			dependencies = (
+				5273B0A530C6CC6D002E3719 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5245229430C3A26200CFFD42 /* FoodRecipe */,
@@ -101,6 +107,9 @@
 			);
 			mainGroup = 5245228930C3A26100CFFD42;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				52BC23DA30C6B68D0003E156 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5245229330C3A26200CFFD42 /* Products */;
 			projectDirPath = "";
@@ -119,6 +128,23 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		5273B0A030C6C8DC002E3719 /* Swift Lint */ = {
+			isa = PBXShellScriptBuildPhase;
+			name = "Swift Lint";
+			shellPath = /bin/sh;
+			shellScript = (
+				"if command -v swiftlint >/dev/null 2>&1",
+				"then",
+				"    swiftlint",
+				"else",
+				"    echo \"warning: swiftlint command not found\"",
+				"fi",
+				"",
+			);
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		5245228E30C3A26200CFFD42 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -126,6 +152,13 @@
 			);
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5273B0A530C6CC6D002E3719 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 5273B0A430C6CC6D002E3719 /* SwiftLintBuildToolPlugin */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		524522A630C3A26400CFFD42 /* Debug configuration for PBXNativeTarget "FoodRecipe" */ = {
@@ -333,6 +366,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		52BC23DA30C6B68D0003E156 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.65.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5273B0A430C6CC6D002E3719 /* SwiftLintBuildToolPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 52BC23DA30C6B68D0003E156 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
+			productName = "plugin:SwiftLintBuildToolPlugin";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5245228A30C3A26100CFFD42 /* Project object */;
 	validationLevel = 1;
