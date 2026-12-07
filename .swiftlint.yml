@@ -1,0 +1,30 @@
+
+# FoodRecipe - SwiftLint Configuration
+
+excluded:
+  - build
+  - DerivedData
+  - Pods
+  - Carthage
+  - .build
+
+opt_in_rules:
+  - empty_count
+  - first_where
+  - force_unwrapping
+
+line_length:
+  warning: 120
+  error: 190
+
+file_length:
+  warning: 500
+  error: 1000
+
+function_body_length:
+  warning: 50
+  error: 100
+
+type_body_length:
+  warning: 300
+  error: 400
